@@ -21,3 +21,7 @@ Play the classic game *Pong* with 2 players on a laser projector.
   - Player 1: W and S
   - Player 2: Arrow up and Arrow down
 4. Introduce ball: Hit *Space* key
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
